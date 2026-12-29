@@ -1,0 +1,11 @@
+{
+  "version": "1.1",
+  "servers": [
+    {
+      "name": "SG - Mytel SlowDNS 01",
+      "dns_ip": "1.1.1.1",
+      "ns": "ns1.yourdomain.com",
+      "key": "your_dnstt_public_key_here"
+    }
+  ]
+}
